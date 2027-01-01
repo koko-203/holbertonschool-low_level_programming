@@ -1,1 +1,3 @@
-# holbertonschool-low_level_programmingHolberton School projects in C.
+# holbertonschool-low_level_programming
+
+Holberton School projects in C.
